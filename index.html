@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Иван Зибо — Личная страница</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="fixed-menu">
+            <a class="logo" href="#main">IZ</a>
+
+            <div class="nav-links">
+                <a class="nav-link main-link active" href="#main">Главная</a>
+                <a class="nav-link about-link" href="#about">Обо мне</a>
+                <a class="nav-link skills-link" href="#skills">Навыки</a>
+                <a class="nav-link works-link" href="#works">Работы</a>
+                <a class="nav-link comments-link" href="#comments">Отзывы</a>
+            </div>
+
+            <button class="mobile-button" type="button" aria-label="Меню" aria-expanded="false">
+                <img class="mobile-btn" src="img/mobile_menu.png" alt="Открыть меню" width="36" height="36">
+                <img class="mobile-btn btn-hide" src="img/close_menu.png" alt="Закрыть меню" width="36" height="36">
+            </button>
+        </div>
+
+        
+        <div class="mobile-menu hide">
+            <button class="mobile-close-btn" type="button" aria-label="Закрыть меню">&times;</button>
+                <div class="mobile-nav">
+                    <div class="mobile-nav-links">
+                        <a class="nav-link main-link active" href="#main">Главная</a>
+                        <a class="nav-link about-link" href="#about">Обо мне</a>
+                        <a class="nav-link skills-link" href="#skills">Навыки</a>
+                        <a class="nav-link works-link" href="#works">Работы</a>
+                        <a class="nav-link comments-link" href="#comments">Отзывы</a>
+                    </div>
+                </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="main" class="section-hero">
+            <div class="main-block">
+                <img class="mascot" src="img/maskot.png" alt="Маскот Ивана" width="130">
+                <div class="main-content">
+                    <h1 class="main-title">ИВАН ЗИБО</h1>
+                    <p class="main-subtitle">личная страница разработчика</p>
+                </div>
+                <a class="button" href="#about">Подробнее</a>
+            </div>
+            <div class="moving-planet" aria-hidden="true"></div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2 class="title">ОБО МНЕ</h2>
+                <div class="about-block">
+                    <div class="about-content">
+                        <p class="about-title">
+                            Меня зовут Иван или Ваня. Я хочу стать вайбкодером или верстать сайты.
+                        </p>
+                        <p class="about-title">
+                            На данный момент хочу создать популярную VR-игру, чтобы кто-то такой как я мог веселиться.
+                        </p>
+                        <a class="button" href="#skills">Мои навыки</a>
+                    </div>
+
+                    <div class="about-card">
+                        <img src="img/photo.jpg" alt="Фото Ивана">
+                        <div class="about-meta">
+                            <p><strong>Где живу:</strong> Испания</p>
+                            <p><strong>Возраст:</strong> 14</p>
+                            <p><strong>Дата рождения:</strong> 2012</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="moving-cloud" aria-hidden="true"></div>
+        </section>
+
+        <section id="skills">
+            <div class="container">
+                <h2 class="title">НАВЫКИ</h2>
+                <div class="skills-block">
+                    <div class="skills-card">
+                        <p>
+                            Этот сайт я сделал в рамках обучения в школе <strong>Rocket Tech School</strong>.
+                        </p>
+                        <div class="languages">
+                            <img src="img/html.png" alt="HTML" width="72">
+                            <img src="img/css.png" alt="CSS" width="72">
+                            <img src="img/js.png" alt="JavaScript" width="72">
+                        </div>
+                        <a class="button" href="#works">Смотреть работы</a>
+                    </div>
+                </div>
+            </div>
+            <div class="moving-planet2" aria-hidden="true"></div>
+        </section>
+
+        <section id="works">
+            <div class="container">
+                <h2 class="title">РАБОТЫ</h2>
+                <div class="works-block">
+                    <a class="work-card" href="https://smthabtme.netlify.app" target="_blank" rel="noopener noreferrer">
+                        <img src="img/personal.png" alt="Проект: Обо мне">
+                        <span class="work-badge">Обо мне ↗</span>
+                    </a>
+
+                    <a class="work-card" href="https://airobotsnew.netlify.app" target="_blank" rel="noopener noreferrer">
+                        <img src="img/airobots.png" alt="Проект: Умные роботы">
+                        <span class="work-badge">AI Robots ↗</span>
+                    </a>
+
+                    <a class="work-card" href="https://avengersinitiation.netlify.app" target="_blank" rel="noopener noreferrer">
+                        <img src="img/marvelinitiation.png" alt="Проект: Avengers Initiation">
+                        <span class="work-badge">Avengers ↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="comments">
+            <div class="container">
+                <h2 class="title">ОТЗЫВЫ</h2>
+                <div class="comments-block">
+                    <div class="comment-pair">
+                        <div class="comment-card">
+                            <img src="img/photo1.png" alt="Владимир">
+                            <div class="comment-author">
+                                <h3>Владимир</h3>
+                                <p>Основатель Rocket Tech School</p>
+                            </div>
+                        </div>
+                        <div class="comment">
+                            <p>
+                                Этот мальчик проходил обучение веб-разработке 4 месяца
+                                и уже создаёт сложные сайты!
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="comment-pair">
+                        <div class="comment-card">
+                            <img src="img/photo2.png" alt="Диана">
+                            <div class="comment-author">
+                                <h3>Диана</h3>
+                                <p>Product Lead Rocket Tech School</p>
+                            </div>
+                        </div>
+                        <div class="comment">
+                            <p>
+                                Очень хорошо пишет код. Отличная оптимизация сайта.
+                                Современное, стильное, молодёжное решение!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <p class="footer-name">ИВАН ЗИБО</p>
+            <p>Личный сайт веб-разработчика</p>
+        </div>
+        <div class="footer-year">
+            <p>© 2026</p>
+        </div>
+        <div class="footer-links">
+            <a href="#" aria-label="Facebook"><img src="img/facebook.svg" alt=""></a>
+            <a href="#" aria-label="Instagram"><img src="img/instagram.svg" alt=""></a>
+            <a href="#" aria-label="Telegram"><img src="img/telegram.svg" alt=""></a>
+            <a href="#" aria-label="Discord"><img src="img/discord.svg" alt=""></a>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
